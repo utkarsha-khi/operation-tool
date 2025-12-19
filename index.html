@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Operations Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Text Operations Tool</h1>
+  <textarea id="text-input" placeholder="Type or paste your text here..."></textarea>
+
+  <div class="buttons">
+    <button onclick="toUpperCase()">UPPERCASE</button>
+    <button onclick="toLowerCase()">lowercase</button>
+    <button onclick="clearText()">Clear Text</button>
+  </div>
+
+  <div class="stats">
+    <p>Total Words: <span id="word-count">0</span></p>
+    <p>Total Characters: <span id="char-count">0</span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
